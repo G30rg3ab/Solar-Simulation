@@ -1,0 +1,15 @@
+Planet Alignments 
+planetery alignment at 0.001
+planetery alignment at 0.002
+planetery alignment at 0.003
+planetery alignment at 0.004
+planetery alignment at 0.005
+planetery alignment at 0.006
+planetery alignment at 0.007
+planetery alignment at 0.008
+planetery alignment at 0.009000000000000001
+planetery alignment at 0.01
+planetery alignment at 0.011
+planetery alignment at 0.012
+planetery alignment at 0.013000000000000001
+planetery alignment at 0.014

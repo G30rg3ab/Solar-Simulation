@@ -1,0 +1,97 @@
+# number of iterations
+10000000
+# timestep (earth yr)
+0.001
+# gravitational constant (AU^3 M⊙^-1 yr^-2)
+1.18638e-4
+# launch satelite
+1
+
+# SUN DATA 
+# name
+sun
+# mass M⊕
+332946
+# orbital radius AU
+0.0
+# colour
+orange
+# animation radius
+0.05
+
+# MERCURY DATA
+# name
+mercury
+# mass M⊕
+0.06
+# orbital radius AU
+0.387
+# colour
+gray
+# animation radius
+0.01
+
+# VENUS DATA
+# name
+venus
+# mass M⊕
+0.82
+# orbital radius AU
+0.723
+# colour
+burlywood
+# animation radius
+0.025
+
+# EARTH DATA
+# name
+earth
+# mass M⊕
+1
+# orbital radius AU
+1.0
+# colour
+b
+# animation radius
+0.03
+
+# MARS DATA
+# name
+mars
+# mass M⊕
+0.11
+# orbital radius AU
+1.524
+# colour
+r
+# animation radius
+0.01
+
+# JUPITER DATA
+# name
+jupiter
+# mass M⊕
+0.00095446
+# orbital radius AU
+5.2
+# colour 
+peru
+# animation radius 
+0.04
+
+
+# SATELITE DATA
+# name
+satelite
+# mass M⊕
+1e-21
+# orbital radius
+1.00000001
+# colour
+k
+# animation radius
+0.02
+# velocity (in AU/yr)
+1.11
+# angle (in radians)
+0.95825877
